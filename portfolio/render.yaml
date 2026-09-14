@@ -3,7 +3,7 @@ services:
     name: portfolio-api
     env: python
     plan: free
-    buildCommand: cd backend && pip install -r requirements.txt && python manage.py migrate
+    buildCommand: cd backend && pip install -r requirements.txt && python manage.py migrate && python manage.py loaddata core/fixtures/initial_data.json
     startCommand: cd backend && gunicorn --bind 0.0.0.0:$PORT portfolio_backend.wsgi:application
     envVars:
       - key: PYTHON_VERSION

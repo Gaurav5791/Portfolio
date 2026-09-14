@@ -1,0 +1,350 @@
+[
+{
+  "model": "core.profile",
+  "pk": 1,
+  "fields": {
+    "name": "Gaurav Kumar Gupta",
+    "title": "AI & Data Science Developer",
+    "bio": "I am a student pursuing an undergraduate degree in AI & Data Science, passionate about building intelligent systems and full-stack applications. With a strong foundation in Python, Java, and Machine Learning, I enjoy solving complex algorithms and developing scalable solutions.",
+    "avatar": "",
+    "email": "gauravgtp614@gmail.com",
+    "github": "https://github.com/Gaurav5791",
+    "linkedin": "https://www.linkedin.com/in/gaurav-kumar-gupta-856596364/",
+    "twitter": "",
+    "created_at": "2026-09-14T06:10:48.331Z",
+    "updated_at": "2026-09-14T06:10:48.331Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 1,
+  "fields": {
+    "category": "frontend",
+    "name": "React",
+    "proficiency": 85,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:12:01.611Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 2,
+  "fields": {
+    "category": "backend",
+    "name": "Django",
+    "proficiency": 80,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:12:36.264Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 3,
+  "fields": {
+    "category": "frontend",
+    "name": "TypeScript",
+    "proficiency": 85,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:13:31.262Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 4,
+  "fields": {
+    "category": "frontend",
+    "name": "Tailwind CSS",
+    "proficiency": 80,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:14:02.513Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 5,
+  "fields": {
+    "category": "frontend",
+    "name": "Framer Motion",
+    "proficiency": 75,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:14:29.326Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 6,
+  "fields": {
+    "category": "frontend",
+    "name": "Three.js (3D)",
+    "proficiency": 70,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:14:45.230Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 7,
+  "fields": {
+    "category": "backend",
+    "name": "Python",
+    "proficiency": 70,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:15:00.513Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 8,
+  "fields": {
+    "category": "backend",
+    "name": "JAVA",
+    "proficiency": 75,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:15:17.307Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 9,
+  "fields": {
+    "category": "ai_ml",
+    "name": "Machine Learning",
+    "proficiency": 75,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:15:34.807Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 10,
+  "fields": {
+    "category": "ai_ml",
+    "name": "TensorFlow",
+    "proficiency": 75,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:16:01.712Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 11,
+  "fields": {
+    "category": "ai_ml",
+    "name": "Data Analysis",
+    "proficiency": 75,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:16:17.926Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 12,
+  "fields": {
+    "category": "tools",
+    "name": "Git",
+    "proficiency": 85,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:16:36.924Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 13,
+  "fields": {
+    "category": "tools",
+    "name": "Vite",
+    "proficiency": 75,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:16:49.993Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 14,
+  "fields": {
+    "category": "tools",
+    "name": "VS Code",
+    "proficiency": 90,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:17:12.739Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 15,
+  "fields": {
+    "category": "ai_ml",
+    "name": "Deep Learning",
+    "proficiency": 80,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:17:47.837Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 16,
+  "fields": {
+    "category": "languages",
+    "name": "C",
+    "proficiency": 80,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:18:19.222Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 17,
+  "fields": {
+    "category": "languages",
+    "name": "C++",
+    "proficiency": 90,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:18:36.053Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 18,
+  "fields": {
+    "category": "languages",
+    "name": "Python",
+    "proficiency": 90,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:18:51.838Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 19,
+  "fields": {
+    "category": "languages",
+    "name": "Java",
+    "proficiency": 90,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:19:05.539Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 20,
+  "fields": {
+    "category": "databases",
+    "name": "MYSQL",
+    "proficiency": 80,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:19:54.145Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 21,
+  "fields": {
+    "category": "databases",
+    "name": "SQL",
+    "proficiency": 80,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:20:07.735Z"
+  }
+},
+{
+  "model": "core.skill",
+  "pk": 22,
+  "fields": {
+    "category": "databases",
+    "name": "MongoDB",
+    "proficiency": 80,
+    "icon": "",
+    "order": 0,
+    "created_at": "2026-09-14T06:20:28.174Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 1,
+  "fields": {
+    "title": "RapidAid",
+    "description": "A comprehensive emergency ambulance response system that enables users to request an ambulance instantly, share live GPS location, and connect with the nearest available ambulance driver for faster emergency response.",
+    "long_description": "RapidAid is a comprehensive emergency ambulance response system that enables users to request an ambulance instantly, share live GPS location, and connect with the nearest available ambulance driver for faster emergency response.",
+    "image": "projects/images.jpg",
+    "tech_stack": "HTML5, CSS3, JavaScript, Python 3, Flask (Web Framework), Flask-CORS, MySQL, REST API",
+    "repository_url": "https://github.com/Gaurav5791/RapidAid",
+    "live_url": null,
+    "featured": false,
+    "order": 0,
+    "created_at": "2026-09-14T06:28:31.644Z",
+    "updated_at": "2026-09-14T08:32:26.699Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 2,
+  "fields": {
+    "title": "CourseReg",
+    "description": "A 3-role course registration system that grew into a small LMS: students browse the catalog, request to enroll/drop, work through course content and quizzes, earn certificates and badges, complete side quests, and get course recommendations toward a career path. An admin manages the course catalog, lesson content, quizzes, side quests, and career paths. A registrar approves or rejects every enroll/drop request and is the only one who can remove a course.",
+    "long_description": "A 3-role course registration system that grew into a small LMS: students browse the catalog, request to enroll/drop, work through course content and quizzes, earn certificates and badges, complete side quests, and get course recommendations toward a career path. An admin manages the course catalog, lesson content, quizzes, side quests, and career paths. A registrar approves or rejects every enroll/drop request and is the only one who can remove a course.",
+    "image": "projects/course_register_form.jpg",
+    "tech_stack": "Java, Spring Boot, JDBC, MySQL, HTML, CSS, JS",
+    "repository_url": "https://github.com/Gaurav5791/CourseReg",
+    "live_url": null,
+    "featured": false,
+    "order": 0,
+    "created_at": "2026-09-14T06:30:09.607Z",
+    "updated_at": "2026-09-14T08:29:11.556Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 3,
+  "fields": {
+    "title": "VidyaMitra",
+    "description": "Built an AI-Powered Career recommendation platform that analyzes resumes and Github Profiles.",
+    "long_description": "VidyaMitra analyzes your resume, GitHub profile, and skills to recommend perfect career matches, ATS scores, skill gaps, and learning paths.",
+    "image": "projects/ac445b18-58c9-43d3-969b-65013973638d-cover.png",
+    "tech_stack": "Python 3.9, Flask, scikit-learn (ML), MySQL, HTML, CSS, Jinja2",
+    "repository_url": "https://github.com/Gaurav5791/VidyaMitra",
+    "live_url": null,
+    "featured": false,
+    "order": 0,
+    "created_at": "2026-09-14T06:32:02.331Z",
+    "updated_at": "2026-09-14T08:31:56.473Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 4,
+  "fields": {
+    "title": "MirrorCloneFX",
+    "description": "A real-time Python computer vision app that creates multiple mirror-style clones from a live webcam feed using hand gesture recognition. Users can control clone count, visual effects, background segmentation, and frame freeze through intuitive gestures, built with OpenCV.",
+    "long_description": "a real-time Python computer vision app that creates multiple mirror-style clones from a live webcam feed using hand gesture recognition. Users can control clone count, visual effects, background segmentation, and frame freeze through intuitive gestures, built with OpenCV.",
+    "image": "projects/8289_fqe3.png",
+    "tech_stack": "Python , OpenCV, MediaPipe, +4",
+    "repository_url": "https://github.com/Gaurav5791/MirrorCloneFX-",
+    "live_url": null,
+    "featured": false,
+    "order": 0,
+    "created_at": "2026-09-14T06:35:25.674Z",
+    "updated_at": "2026-09-14T08:21:31.607Z"
+  }
+}
+]
