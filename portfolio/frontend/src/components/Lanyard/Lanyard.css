@@ -1,0 +1,16 @@
+.lanyard-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 40; /* High z-index to overlay text */
+  pointer-events: none; /* Let clicks pass through empty space */
+}
+
+.lanyard-wrapper > div {
+  pointer-events: auto; /* Re-enable interactions for the canvas */
+}

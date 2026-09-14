@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  h1, h2 {
+    @apply font-serif font-normal tracking-wide;
+  }
+  body {
+    @apply bg-transparent text-zinc-900 transition-colors duration-500;
+  }
+  
+  .dark body {
+    @apply bg-transparent text-zinc-50;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-white/40 dark:bg-black/20 backdrop-blur-2xl border border-white/60 dark:border-white/10 shadow-[0_8px_32px_0_rgba(31,38,135,0.07)] dark:shadow-[0_8px_32px_0_rgba(0,0,0,0.3)] transition-colors duration-500;
+  }
+}
+
+@layer utilities {
+  .theme-glow {
+    --hg-bg: rgba(255, 255, 255, 0.95);
+    --hg-border: rgba(99, 102, 241, 0.5);
+    --hg-shadow: 0px 15px 40px -5px rgba(99, 102, 241, 0.3);
+  }
+  .dark .theme-glow {
+    --hg-bg: rgba(9, 9, 11, 0.95); /* Extremely dark for 'darkens the background' */
+    --hg-border: rgba(168, 85, 247, 0.6);
+    --hg-shadow: 0px 20px 50px -5px rgba(168, 85, 247, 0.6);
+  }
+}

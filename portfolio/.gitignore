@@ -1,0 +1,24 @@
+# Python / Django
+backend/venv/
+backend/db.sqlite3
+backend/**/__pycache__/
+*.py[cod]
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env.local
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Logs and local editor files
+*.log
+.DS_Store
+.vscode/
